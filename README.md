@@ -1,10 +1,5 @@
 # Laboratory Work 7 — Data Visualization Using Python Libraries
 
-**Student:** Tamirlan Gutiev Timurovich  
-**Group:** CS-54eng  
-**Teacher:** Парфененко Юлія Вікторівна  
-**Subject:** Програмування мовою Python
-
 ## Обрані дані
 - Показник: `SP.POP.TOTL` — Population, total (загальна чисельність населення).
 - Країни: Україна (`UKR`) та Польща (`POL`).
